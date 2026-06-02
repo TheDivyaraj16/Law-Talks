@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Talks | Community</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Divyanshu's Law<span>Talks</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn-nav">Join Community</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Empowering the Legal Community</h1>
+            <p>Connect with top legal minds, attend exclusive webinars, and shape the future of law.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Become a Member</a>
+                <a href="#events" class="btn btn-outline">View Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Law Talks</h2>
+                <div class="divider"></div>
+            </div>
+            <p class="about-text">Law Talks is a global community dedicated to connecting legal professionals, law students, and thought leaders.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>5k+</h3>
+                    <p>Members</p>
+                </div>
+                <div class="stat-box">
+                    <h3>120+</h3>
+                    <p>Events/Year</p>
+                </div>
+                <div class="stat-box">
+                    <h3>50+</h3>
+                    <p>Speakers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Upcoming Sessions</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="events-grid">
+                <div class="card">
+                    <div class="card-date">
+                        <span>15</span>
+                        <small>OCT</small>
+                    </div>
+                    <div class="card-content">
+                        <h4>Corporate Law Summit</h4>
+                        <p>Online • Live</p>
+                        <a href="#" class="text-link">Register Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-date">
+                        <span>22</span>
+                        <small>OCT</small>
+                    </div>
+                    <div class="card-content">
+                        <h4>IP Rights in Tech</h4>
+                        <p>Hybrid</p>
+                        <a href="#" class="text-link">Register Now &rarr;</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-date">
+                        <span>05</span>
+                        <small>NOV</small>
+                    </div>
+                    <div class="card-content">
+                        <h4>Ethics in Litigation</h4>
+                        <p>Zoom</p>
+                        <a href="#" class="text-link">Register Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join the Community</h2>
+                <div class="divider"></div>
+                <p class="mt-3">Fill out the form below and we will get back to you!</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><i class="fas fa-envelope"></i> divyanshuraj05@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +91 7325031966</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Patna, India</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="role">I am a...</label>
+                        <select id="role" name="role">
+                            <option value="lawyer">Lawyer / Attorney</option>
+                            <option value="student">Law Student</option>
+                            <option value="paralegal">Paralegal</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How would you like to contribute?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 Law Talks Community. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
